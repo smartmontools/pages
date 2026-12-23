@@ -1103,6 +1103,16 @@ p {
   margin-top: auto;
 }
 
+.tool-card .command-stack {
+  display: grid;
+  gap: 0.4rem;
+  margin-top: auto;
+}
+
+.tool-card .command-stack .command-box {
+  margin-top: 0;
+}
+
 .tool-card .text-link {
   margin-top: 0.85rem;
 }
